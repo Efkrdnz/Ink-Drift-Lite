@@ -1,0 +1,143 @@
+{
+  "opengl": "4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1",
+  "glsl": "4.50",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "layout": "passed",
+  "linked_programs": 77,
+  "programs": [
+    ".: defaults",
+    "world0: defaults",
+    "world0: CELESTIAL_ART=0",
+    "world0: INK_LEVEL=0",
+    "world0: INK_LEVEL=1",
+    "world0: INK_LEVEL=3",
+    "world0: CLOUD_ART=0",
+    "world0: INK_WIDTH=2",
+    "world0: INK_WIDTH=3",
+    "world0: INK_WIDTH=4",
+    "world0: CLOUD_SIZE=60",
+    "world0: CLOUD_SIZE=70",
+    "world0: CLOUD_SIZE=80",
+    "world0: CLOUD_SIZE=90",
+    "world0: CLOUD_SIZE=110",
+    "world0: CLOUD_SIZE=120",
+    "world0: CLOUD_SIZE=130",
+    "world0: CLOUD_SIZE=140",
+    "world0: CLOUD_DENSITY=10",
+    "world0: CLOUD_DENSITY=20",
+    "world0: CLOUD_DENSITY=30",
+    "world0: CLOUD_DENSITY=40",
+    "world0: CLOUD_DENSITY=50",
+    "world0: CLOUD_DENSITY=60",
+    "world0: CLOUD_DENSITY=70",
+    "world0: CLOUD_DENSITY=90",
+    "world0: CLOUD_DENSITY=100",
+    "world0: CLOUD_HEIGHT=272",
+    "world0: CLOUD_HEIGHT=288",
+    "world0: CLOUD_HEIGHT=320",
+    "world0: CLOUD_HEIGHT=336",
+    "world0: CLOUD_HEIGHT=352",
+    "world0: CLOUD_HEIGHT=368",
+    "world0: CLOUD_HEIGHT=384",
+    "world0: CLOUD_HEIGHT=400",
+    "world0: CLOUD_HEIGHT=416",
+    "world0: CLOUD_HEIGHT=432",
+    "world0: COLOR_BANDS=0",
+    "world0: TERRAIN_VIBRANCE=0",
+    "world0: TERRAIN_VIBRANCE=10",
+    "world0: TERRAIN_VIBRANCE=20",
+    "world0: TERRAIN_VIBRANCE=30",
+    "world0: TERRAIN_VIBRANCE=40",
+    "world0: TERRAIN_VIBRANCE=60",
+    "world0: TERRAIN_VIBRANCE=70",
+    "world0: TERRAIN_VIBRANCE=80",
+    "world0: TERRAIN_VIBRANCE=90",
+    "world0: TERRAIN_VIBRANCE=100",
+    "world0: FOLIAGE_LIFT=0",
+    "world0: FOLIAGE_LIFT=10",
+    "world0: FOLIAGE_LIFT=20",
+    "world0: FOLIAGE_LIFT=30",
+    "world0: FOLIAGE_LIFT=40",
+    "world0: FOLIAGE_LIFT=50",
+    "world0: FOLIAGE_LIFT=70",
+    "world0: FOLIAGE_LIFT=80",
+    "world0: FOLIAGE_LIFT=90",
+    "world0: FOLIAGE_LIFT=100",
+    "world0: CELESTIAL_ART=0,CLOUD_ART=0,CLOUD_DENSITY=10,CLOUD_HEIGHT=272,CLOUD_SIZE=60,COLOR_BANDS=0,FOLIAGE_LIFT=0,INK_LEVEL=0,TERRAIN_VIBRANCE=0",
+    "world0: CLOUD_DENSITY=100,CLOUD_HEIGHT=432,CLOUD_SIZE=140,FOLIAGE_LIFT=100,INK_LEVEL=3,INK_WIDTH=4,TERRAIN_VIBRANCE=100",
+    "world0: CELESTIAL_ART=0,CLOUD_ART=0,COLOR_BANDS=0,FOLIAGE_LIFT=0,INK_LEVEL=0,TERRAIN_VIBRANCE=0",
+    "world0: CLOUD_ART=0,FOLIAGE_LIFT=0,INK_LEVEL=0,TERRAIN_VIBRANCE=100",
+    "world0: CELESTIAL_ART=0,FOLIAGE_LIFT=100,INK_LEVEL=0,TERRAIN_VIBRANCE=0",
+    "world1: defaults",
+    "world1: END_SKY=0",
+    "world1: END_SKY=25",
+    "world1: END_SKY=50",
+    "world1: END_SKY=75",
+    "world1: END_SKY=125",
+    "world1: RING_SPEED=0",
+    "world1: RING_SPEED=50",
+    "world1: RING_SPEED=150",
+    "world1: RING_SPEED=200",
+    "world1: END_SKY=0,RING_SPEED=0",
+    "world1: END_SKY=125,RING_SPEED=200",
+    "world1: END_SKY=125,RING_SPEED=0",
+    "world-1: defaults"
+  ],
+  "pixel_regression": [
+    {
+      "fixture": "day",
+      "max_channel_difference": 0,
+      "pixel_sha256": "4fc19e723cbf43206e36961b6e4987715a798b8bdfcc8a129a52e636f77294ac"
+    },
+    {
+      "fixture": "midnight",
+      "max_channel_difference": 0,
+      "pixel_sha256": "f467ff6d59c72e46d46818d570f910b0741ad0729f15b55846c4a034085ee916"
+    },
+    {
+      "fixture": "sunset",
+      "max_channel_difference": 0,
+      "pixel_sha256": "39080f9d6f9806a6367c600d9d6e02f42207ac15d33d90fecf4787b63a737fad"
+    },
+    {
+      "fixture": "rain",
+      "max_channel_difference": 0,
+      "pixel_sha256": "c7865bf794071297126dcc36ce9ef3c11d4c2cbe18b0055a6e811d7c43b95b17"
+    },
+    {
+      "fixture": "submerged",
+      "max_channel_difference": 0,
+      "pixel_sha256": "350f83038af575e22ce0749bb04556cd4c72300c4853812a48641aef785d900e"
+    },
+    {
+      "fixture": "high_clouds",
+      "max_channel_difference": 0,
+      "pixel_sha256": "5a5b62bd9863dcb6c4ee92c6f80d140813fed1c58503e7f132965bed1c439cd5"
+    },
+    {
+      "fixture": "disabled",
+      "max_channel_difference": 0,
+      "pixel_sha256": "5bac523ab6c09eacefe90cc62e6a1997e0e74ef66ac347d5aa62be9a23f642de"
+    },
+    {
+      "fixture": "ring",
+      "max_channel_difference": 0,
+      "pixel_sha256": "78932ed61171443c7dfb854b7dd10b7d492d389e9d1d4eab61610095fb1e796f"
+    },
+    {
+      "fixture": "ring_later",
+      "max_channel_difference": 0,
+      "pixel_sha256": "a4a6ebff703a7f5171b62ddf67affc5c56968b4e47e1c16c3027eed42b044cff"
+    },
+    {
+      "fixture": "ring_frozen",
+      "max_channel_difference": 0,
+      "pixel_sha256": "f9c6c6184ea786af7b7d7b0a30ba9996cef0a992ae993e81e6f0b147abe2ee99"
+    },
+    {
+      "fixture": "end_disabled",
+      "max_channel_difference": 0,
+      "pixel_sha256": "350f83038af575e22ce0749bb04556cd4c72300c4853812a48641aef785d900e"
+    }
+  ]
+}
